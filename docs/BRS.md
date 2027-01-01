@@ -22,3 +22,7 @@ Replace routine manual screening work, not official legal authority. Run consist
 Procurement officers, technical/financial committees, regulators, finance, auditors, data stewards and authorized suppliers. System owner must approve procedures, policy, and authority limits before pilot.
 ## Exclusions
 Live procurement execution, legally binding disqualification or award, verification of legal authenticity from text, unapproved personal-data collection or protected bids. Individual identity, signed policies, formal appeals and official integrations are production gates.
+
+
+## v0.3 scope extension
+BR-11: automate illustrative routine checks for distinct SETAD procurement/auction and SATE research calls; keep ambiguity in exception route. BR-12: source-inspired synthetic population and segregated provenance. BR-13: price signals are advisory only; no automatic fraud/exclusion decision.

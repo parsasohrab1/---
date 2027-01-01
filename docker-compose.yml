@@ -6,6 +6,7 @@ services:
     environment:
       NPIP_OPERATOR_KEY: ${NPIP_OPERATOR_KEY:?Set a distinct operator key in .env}
       NPIP_AUDITOR_KEY: ${NPIP_AUDITOR_KEY:?Set a distinct auditor key in .env}
+      NPIP_DEMO_SIGNING_PUBLIC_KEY: ${NPIP_DEMO_SIGNING_PUBLIC_KEY:-}
     volumes:
       - npip_runtime:/runtime
     restart: unless-stopped

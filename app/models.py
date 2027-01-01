@@ -36,6 +36,8 @@ class DocumentInput(BaseModel):
     kind: DocType
     name: str=Field(min_length=1,max_length=150)
     content_b64: str=Field(min_length=1,max_length=4_000_000)
+    signature_b64: str | None=Field(default=None,max_length=512)
+    signer_key_id: str | None=Field(default=None,max_length=80)
 class ReviewInput(BaseModel):
     note: str=Field(min_length=10,max_length=2000)
     action: Literal["request_correction","acknowledge","escalate"]

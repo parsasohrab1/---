@@ -13,3 +13,7 @@
 | Persian NLP / Legal RAG / ML | rule-based normalization/extraction + trained synthetic character n-gram classification suggestion; real ML/RAG validation pending |
 | Budget/contract intelligence | interfaces planned, data and approvals pending |
 | Official integration | not connected |
+
+
+## v0.3 additions
+Simulation corpus generator, separate SATE profile, price ridge, logistic signal detection, holdout reports, OCR availability and extraction, demo detached signature, dashboard workflow statistics: implemented in synthetic sandbox. Official PKI/integration, enacted rule acceptance, operational validation: not implemented.

@@ -12,10 +12,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-fas poppler-utils fonts-dejavu-core
       - run: python -m pip install -r requirements.txt
       - run: python scripts/generate_synthetic.py
       - run: python -m scripts.train_nlp
       - run: git diff --exit-code data/synthetic
+      - run: python -m scripts.train_analytics
+      - run: python -m scripts.evaluate_workflows
+      - run: git diff --exit-code data/simulation/model.json data/simulation/metrics.json data/simulation/workflow_metrics.json
+      - run: python -c "from app.document_tools import capabilities; assert capabilities()['ocr_farsi']"
       - run: python -m pytest -q
       - run: python -m compileall -q app
       - run: node --check frontend/app.js

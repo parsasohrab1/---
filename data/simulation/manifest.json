@@ -1,0 +1,41 @@
+{
+  "case_count": 1500,
+  "dataset": "NAPAS-SIM-2027-v1",
+  "groups": {
+    "SATE_test": {
+      "cases": 94,
+      "offers": 475
+    },
+    "SATE_train": {
+      "cases": 282,
+      "offers": 1401
+    },
+    "SATE_validation": {
+      "cases": 99,
+      "offers": 495
+    },
+    "SETAD_test": {
+      "cases": 206,
+      "offers": 1003
+    },
+    "SETAD_train": {
+      "cases": 618,
+      "offers": 3026
+    },
+    "SETAD_validation": {
+      "cases": 201,
+      "offers": 966
+    }
+  },
+  "license_note": "Original synthetic data; no actual portal rows, identities, price distributions or private proposals copied.",
+  "offer_count": 7366,
+  "real_records": 0,
+  "seed": 14051011,
+  "sha256": "fcb89294f4d172f6607c6541210957c6800c7fe4573dab17b2fbd16f8f6b62b8",
+  "source_fields_only": {
+    "SATE": "https://aghigh.ac.ir/news-and-announcements/news-archive/697",
+    "SETAD": "https://apnp.gov.ir/auction-sale/"
+  },
+  "split_design": "Temporal group 2024/2025/2026 and non-overlapping fictional organization and supplier ID ranges.",
+  "synthetic": true
+}

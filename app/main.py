@@ -9,13 +9,17 @@ from .core import analyze
 from .models import CaseInput, OfferInput, DocumentInput, ReviewInput, LoginInput, utc
 from .screening import screen_case, POLICY_VERSION
 from .nlp import suggest
+from .document_tools import extract,verify_demo_signature,capabilities
+from .simulation import population,case_index,clean_case,DATA
+from .simulation_screening import screen_simulation,procurement_case
+from .analytics import analyze_simulation
 from .storage import ROOT, db, init, uid, now, payload, all_payload, audit, load_offers
 
 @asynccontextmanager
 async def lifespan(app):
     init()
     yield
-app=FastAPI(title="NAPAS | غربالگری هوشمند معاملات",version="0.2.0",lifespan=lifespan)
+app=FastAPI(title="NAPAS | غربالگری هوشمند معاملات",version="0.3.0",lifespan=lifespan)
 app.mount("/static",StaticFiles(directory=ROOT/"frontend"),name="static")
 
 def fail(status,detail): raise HTTPException(status,detail)
@@ -49,7 +53,7 @@ def latest(c,cid):
     row=c.execute("SELECT id,created_at,payload FROM runs WHERE case_id=? ORDER BY rowid DESC LIMIT 1",(cid,)).fetchone()
     if not row: return None
     result={"id":row["id"],"created_at":row["created_at"],**payload(row)}
-    result["stale"]=result["input_sha256"]!=snapshot_hash(get_case(c,cid),load_offers(c,cid))
+    result["stale"]=result["input_sha256"]!=snapshot_hash(get_case(c,cid),load_offers(c,cid)) or result["policy_version"]!=POLICY_VERSION
     return result
 def save(c,table,record,foreign=None):
     # Table names static at call sites.
@@ -68,7 +72,7 @@ async def headers(request:Request,call_next):
 @app.get("/")
 def home(): return FileResponse(ROOT/"frontend/index.html")
 @app.get("/health")
-def health(): return {"status":"ok","mode":"synthetic","version":"0.2.0"}
+def health(): return {"status":"ok","mode":"synthetic","version":"0.3.0"}
 @app.get("/records")
 def records():
     return json.loads((ROOT/"data/synthetic/records.json").read_text(encoding="utf-8"))
@@ -136,20 +140,15 @@ def upload(oid:str,data:DocumentInput,r=Depends(operator)):
     if not raw or len(raw)>2_000_000: fail(413,"Maximum document bytes: 2 MB")
     name=Path(data.name).name
     try:
-        if name.lower().endswith(".pdf") and raw.startswith(b"%PDF-"):
-            from pypdf import PdfReader
-            reader=PdfReader(io.BytesIO(raw))
-            if reader.is_encrypted or len(reader.pages)>30: fail(422,"Encrypted or long PDF; max 30 pages")
-            text="\n".join((page.extract_text() or "") for page in reader.pages)[:20000]
-        elif name.lower().endswith(".txt"): text=raw.decode("utf-8")[:20000]
-        else: fail(422,"Only UTF-8 TXT and textual PDF supported")
-    except HTTPException: raise
-    except Exception: fail(422,"Document extraction failed")
-    # Never infer authenticity from text. OCR/model and digital signature verification are future integrations.
+        extracted=extract(raw,name)
+    except Exception: fail(422,"Document extraction failed or format unsupported")
+    text=extracted["text"]
+    signature=verify_demo_signature(raw,data.signature_b64,data.signer_key_id)
+    # Even a valid demo signature does not establish real identity or official authenticity.
     normalized=text.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789")).replace("ي","ی").replace("ك","ک")
     matches=re.findall(r"(?:شماره|شناسه)\s*[:：]?\s*([0-9]{3,20})",normalized)[:10]
     record={"id":uid(),"kind":data.kind,"name":name,"verified":False,"verification_basis":"unverified_upload",
-            "sha256":hashlib.sha256(raw).hexdigest(),"excerpt":normalized[:1000],"candidate_identifiers":matches,"characters_extracted":len(normalized),"classification_suggestion":suggest(normalized)}
+            "sha256":hashlib.sha256(raw).hexdigest(),"excerpt":normalized[:1000],"candidate_identifiers":matches,"characters_extracted":len(normalized),"classification_suggestion":suggest(normalized),"extraction_mode":extracted["mode"],"extraction_status":extracted["status"],"signature_verification":signature}
     with db() as c:
         get_offer(c,oid); save(c,"documents",record,oid); audit(c,r,"upload_document",record["id"],oid)
     return record
@@ -200,3 +199,35 @@ def report(cid:str,r=Depends(role)):
     for row in run["results"]:
         for check in row["checks"]: w.writerow([safe(x) for x in [row["offer_id"],run["policy_version"],row["outcome"],row["provisional_rank"],check["code"],check["status"],check["evidence"]]])
     return StreamingResponse(iter(["\ufeff"+out.getvalue()]),media_type="text/csv",headers={"Content-Disposition":"attachment; filename=screening.csv"})
+
+@app.get("/api/simulation/summary")
+def simulation_summary(r=Depends(role)):
+    manifest=json.loads((DATA.parent/"manifest.json").read_text(encoding="utf-8"))
+    metrics=json.loads((DATA.parent/"metrics.json").read_text(encoding="utf-8"))
+    workflow=json.loads((DATA.parent/"workflow_metrics.json").read_text(encoding="utf-8"))
+    return {"manifest":manifest,"metrics":metrics,"workflow":workflow,"capabilities":capabilities()}
+@app.get("/api/simulation/cases")
+def simulation_cases(source:str="ALL",offset:int=0,limit:int=25,r=Depends(role)):
+    if source not in ("ALL","SETAD","SATE") or offset<0 or not 1<=limit<=100:fail(422,"Invalid filters")
+    rows=[c for c in population() if source=="ALL" or c["source_profile"]==source]
+    return {"total":len(rows),"offset":offset,"items":[{k:v for k,v in c.items() if k not in ("offers","split")} | {"offer_count":len(c["offers"])} for c in rows[offset:offset+limit]]}
+@app.get("/api/simulation/cases/{cid}")
+def simulation_detail(cid:str,r=Depends(role)):
+    c=case_index().get(cid)
+    if c is None:fail(404,"Simulation case not found")
+    return {"case":clean_case(c),"screening":screen_simulation(c),"analytics":analyze_simulation(c)}
+@app.post("/api/simulation/cases/{cid}/adopt",status_code=201)
+def adopt_simulation(cid:str,r=Depends(operator)):
+    c=case_index().get(cid)
+    if c is None:fail(404,"Simulation case not found")
+    if c["source_profile"]!="SETAD":fail(409,"SATE research calls use separate evaluation")
+    case,offers=procurement_case(c)
+    with db() as conn:
+        if conn.execute("SELECT 1 FROM cases WHERE id=?",(cid,)).fetchone():fail(409,"Case already imported")
+        save(conn,"cases",case)
+        for o in offers:
+            docs=o.pop("documents")
+            save(conn,"offers",o,cid)
+            for d in docs:save(conn,"documents",d,o["id"])
+        audit(conn,r,"adopt_synthetic",cid,"SETAD profile simulation; not real portal data")
+    return {"id":cid,"synthetic":True,"offer_count":len(offers)}
