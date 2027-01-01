@@ -1,0 +1,422 @@
+[
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-0",
+    "text": "گواهی ثبت شرکت نمونه شماره 1234 در اداره ثبت"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-0",
+    "text": "گواهی ثبت شرکت نمونه شماره 6789 در اداره ثبت"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-0",
+    "text": "گواهی ثبت شرکت نمونه شماره 2468 در اداره ثبت"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-1",
+    "text": "آگهی تأسیس شخص حقوقی فرضی با شماره ثبت 1234"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-1",
+    "text": "آگهی تأسیس شخص حقوقی فرضی با شماره ثبت 6789"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-1",
+    "text": "آگهی تأسیس شخص حقوقی فرضی با شماره ثبت 2468"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-2",
+    "text": "شناسه ملی و ثبت شخصیت حقوقی آزمایشی 1234"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-2",
+    "text": "شناسه ملی و ثبت شخصیت حقوقی آزمایشی 6789"
+  },
+  {
+    "label": "registration",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "registration-train-2",
+    "text": "شناسه ملی و ثبت شخصیت حقوقی آزمایشی 2468"
+  },
+  {
+    "label": "registration",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "registration-test-0",
+    "text": "روزنامه رسمی درباره تغییرات شرکت و شماره ثبت 1234"
+  },
+  {
+    "label": "registration",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "registration-test-0",
+    "text": "روزنامه رسمی درباره تغییرات شرکت و شماره ثبت 6789"
+  },
+  {
+    "label": "registration",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "registration-test-0",
+    "text": "روزنامه رسمی درباره تغییرات شرکت و شماره ثبت 2468"
+  },
+  {
+    "label": "registration",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "registration-test-1",
+    "text": "مدرک ثبتی شخصیت حقوقی و شناسه 1234"
+  },
+  {
+    "label": "registration",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "registration-test-1",
+    "text": "مدرک ثبتی شخصیت حقوقی و شناسه 6789"
+  },
+  {
+    "label": "registration",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "registration-test-1",
+    "text": "مدرک ثبتی شخصیت حقوقی و شناسه 2468"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-0",
+    "text": "ضمانت نامه بانکی شرکت در مناقصه شماره 1234"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-0",
+    "text": "ضمانت نامه بانکی شرکت در مناقصه شماره 6789"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-0",
+    "text": "ضمانت نامه بانکی شرکت در مناقصه شماره 2468"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-1",
+    "text": "تضمین معتبر شرکت در معامله آزمایشی به مبلغ 1234"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-1",
+    "text": "تضمین معتبر شرکت در معامله آزمایشی به مبلغ 6789"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-1",
+    "text": "تضمین معتبر شرکت در معامله آزمایشی به مبلغ 2468"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-2",
+    "text": "وثیقه و ضمانت نامه پیشنهادی شماره 1234"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-2",
+    "text": "وثیقه و ضمانت نامه پیشنهادی شماره 6789"
+  },
+  {
+    "label": "guarantee",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "guarantee-train-2",
+    "text": "وثیقه و ضمانت نامه پیشنهادی شماره 2468"
+  },
+  {
+    "label": "guarantee",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "guarantee-test-0",
+    "text": "گواهی تضمین حسن انجام تعهدات بانکی شماره 1234"
+  },
+  {
+    "label": "guarantee",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "guarantee-test-0",
+    "text": "گواهی تضمین حسن انجام تعهدات بانکی شماره 6789"
+  },
+  {
+    "label": "guarantee",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "guarantee-test-0",
+    "text": "گواهی تضمین حسن انجام تعهدات بانکی شماره 2468"
+  },
+  {
+    "label": "guarantee",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "guarantee-test-1",
+    "text": "تأییدیه صادرکننده ضمانت نامه برای پیشنهاد 1234"
+  },
+  {
+    "label": "guarantee",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "guarantee-test-1",
+    "text": "تأییدیه صادرکننده ضمانت نامه برای پیشنهاد 6789"
+  },
+  {
+    "label": "guarantee",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "guarantee-test-1",
+    "text": "تأییدیه صادرکننده ضمانت نامه برای پیشنهاد 2468"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-0",
+    "text": "روش اجرایی و مشخصات فنی تجهیزات نمونه 1234"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-0",
+    "text": "روش اجرایی و مشخصات فنی تجهیزات نمونه 6789"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-0",
+    "text": "روش اجرایی و مشخصات فنی تجهیزات نمونه 2468"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-1",
+    "text": "رزومه تیم فنی و برنامه زمان بندی خدمات 1234"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-1",
+    "text": "رزومه تیم فنی و برنامه زمان بندی خدمات 6789"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-1",
+    "text": "رزومه تیم فنی و برنامه زمان بندی خدمات 2468"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-2",
+    "text": "شرح توانمندی فنی و نقشه اجرایی آزمایشی 1234"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-2",
+    "text": "شرح توانمندی فنی و نقشه اجرایی آزمایشی 6789"
+  },
+  {
+    "label": "technical",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "technical-train-2",
+    "text": "شرح توانمندی فنی و نقشه اجرایی آزمایشی 2468"
+  },
+  {
+    "label": "technical",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "technical-test-0",
+    "text": "گزارش ارزیابی فنی و تخصصی با مشخصات دستگاه 1234"
+  },
+  {
+    "label": "technical",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "technical-test-0",
+    "text": "گزارش ارزیابی فنی و تخصصی با مشخصات دستگاه 6789"
+  },
+  {
+    "label": "technical",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "technical-test-0",
+    "text": "گزارش ارزیابی فنی و تخصصی با مشخصات دستگاه 2468"
+  },
+  {
+    "label": "technical",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "technical-test-1",
+    "text": "مدارک تجربه اجرایی و شرح روش انجام کار 1234"
+  },
+  {
+    "label": "technical",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "technical-test-1",
+    "text": "مدارک تجربه اجرایی و شرح روش انجام کار 6789"
+  },
+  {
+    "label": "technical",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "technical-test-1",
+    "text": "مدارک تجربه اجرایی و شرح روش انجام کار 2468"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-0",
+    "text": "پیشنهاد مالی و جدول قیمت پیشنهادی ریال 1234"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-0",
+    "text": "پیشنهاد مالی و جدول قیمت پیشنهادی ریال 6789"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-0",
+    "text": "پیشنهاد مالی و جدول قیمت پیشنهادی ریال 2468"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-1",
+    "text": "فرم قیمت خرید و مبلغ پیشنهادی آزمایشی 1234"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-1",
+    "text": "فرم قیمت خرید و مبلغ پیشنهادی آزمایشی 6789"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-1",
+    "text": "فرم قیمت خرید و مبلغ پیشنهادی آزمایشی 2468"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-2",
+    "text": "جدول بهای واحد اقلام و جمع کل قیمت 1234"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-2",
+    "text": "جدول بهای واحد اقلام و جمع کل قیمت 6789"
+  },
+  {
+    "label": "price",
+    "split": "train",
+    "synthetic": true,
+    "template_group": "price-train-2",
+    "text": "جدول بهای واحد اقلام و جمع کل قیمت 2468"
+  },
+  {
+    "label": "price",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "price-test-0",
+    "text": "پاکت مالی حاوی مبلغ کل ریالی پیشنهاد 1234"
+  },
+  {
+    "label": "price",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "price-test-0",
+    "text": "پاکت مالی حاوی مبلغ کل ریالی پیشنهاد 6789"
+  },
+  {
+    "label": "price",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "price-test-0",
+    "text": "پاکت مالی حاوی مبلغ کل ریالی پیشنهاد 2468"
+  },
+  {
+    "label": "price",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "price-test-1",
+    "text": "ریز قیمت و هزینه پیشنهادی خدمات 1234"
+  },
+  {
+    "label": "price",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "price-test-1",
+    "text": "ریز قیمت و هزینه پیشنهادی خدمات 6789"
+  },
+  {
+    "label": "price",
+    "split": "test",
+    "synthetic": true,
+    "template_group": "price-test-1",
+    "text": "ریز قیمت و هزینه پیشنهادی خدمات 2468"
+  }
+]

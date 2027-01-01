@@ -1,0 +1,3971 @@
+[
+  {
+    "id": "SYN-C-001",
+    "title": "خرید تجهیزات شبکه — نمونه 1",
+    "organization": "دستگاه فرضی 1",
+    "procedure": "public_single",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 86000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-001-B-1",
+        "supplier": "شرکت فرضی 1-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 68800000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-001-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-001-B-2",
+        "supplier": "شرکت فرضی 1-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 79980000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-001-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-001-B-3",
+        "supplier": "شرکت فرضی 1-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 91160000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-001-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-001-B-4",
+        "supplier": "شرکت فرضی 1-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 102340000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-001-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-001-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-002",
+    "title": "تأمین تجهیزات آزمایشگاهی — نمونه 2",
+    "organization": "دستگاه فرضی 2",
+    "procedure": "public_two_stage",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 19000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-002-B-1",
+        "supplier": "شرکت فرضی 2-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 15200000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-002-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-002-B-2",
+        "supplier": "شرکت فرضی 2-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 17670000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-002-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-002-B-3",
+        "supplier": "شرکت فرضی 2-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 20140000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-002-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-002-B-4",
+        "supplier": "شرکت فرضی 2-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 22610000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-002-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-002-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-003",
+    "title": "خدمات نگهداری ساختمان — نمونه 3",
+    "organization": "دستگاه فرضی 3",
+    "procedure": "restricted_single",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 8000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-003-B-1",
+        "supplier": "شرکت فرضی 3-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 6400000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-003-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-003-B-2",
+        "supplier": "شرکت فرضی 3-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 7440000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-003-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-003-B-3",
+        "supplier": "شرکت فرضی 3-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 8480000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-003-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-003-B-4",
+        "supplier": "شرکت فرضی 3-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 9520000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-003-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-003-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-004",
+    "title": "بهسازی زیرساخت — نمونه 4",
+    "organization": "دستگاه فرضی 4",
+    "procedure": "restricted_two_stage",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 40000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-004-B-1",
+        "supplier": "شرکت فرضی 4-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 32000000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-004-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-004-B-2",
+        "supplier": "شرکت فرضی 4-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 37200000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-004-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-004-B-3",
+        "supplier": "شرکت فرضی 4-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 42400000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-004-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-004-B-4",
+        "supplier": "شرکت فرضی 4-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 47600000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-004-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-004-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-005",
+    "title": "فروش تجهیزات مستعمل — نمونه 5",
+    "organization": "دستگاه فرضی 5",
+    "procedure": "auction",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 36000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-005-B-1",
+        "supplier": "شرکت فرضی 5-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 28800000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-005-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-005-B-2",
+        "supplier": "شرکت فرضی 5-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 33480000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-005-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-005-B-3",
+        "supplier": "شرکت فرضی 5-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 38160000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-005-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-005-B-4",
+        "supplier": "شرکت فرضی 5-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 42840000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-005-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-005-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-006",
+    "title": "استعلام خدمات فنی — نمونه 6",
+    "organization": "دستگاه فرضی 1",
+    "procedure": "quotation",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 33000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-006-B-1",
+        "supplier": "شرکت فرضی 6-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 26400000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-006-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-006-B-2",
+        "supplier": "شرکت فرضی 6-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 30690000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-006-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-006-B-3",
+        "supplier": "شرکت فرضی 6-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 34980000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-006-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-006-B-4",
+        "supplier": "شرکت فرضی 6-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 39270000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-006-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-006-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-007",
+    "title": "خرید خدمات تخصصی — نمونه 7",
+    "organization": "دستگاه فرضی 2",
+    "procedure": "direct_award",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 22000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-007-B-1",
+        "supplier": "شرکت فرضی 7-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 17600000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-007-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-007-B-2",
+        "supplier": "شرکت فرضی 7-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 20460000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-007-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-007-B-3",
+        "supplier": "شرکت فرضی 7-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 23320000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-007-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-007-B-4",
+        "supplier": "شرکت فرضی 7-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 26180000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-007-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-007-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-008",
+    "title": "خرید تجهیزات شبکه — نمونه 8",
+    "organization": "دستگاه فرضی 3",
+    "procedure": "public_single",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 18000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-008-B-1",
+        "supplier": "شرکت فرضی 8-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 14400000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-008-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-008-B-2",
+        "supplier": "شرکت فرضی 8-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 16740000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-008-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-008-B-3",
+        "supplier": "شرکت فرضی 8-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 19080000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-008-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-008-B-4",
+        "supplier": "شرکت فرضی 8-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 21420000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-008-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-008-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-009",
+    "title": "تأمین تجهیزات آزمایشگاهی — نمونه 9",
+    "organization": "دستگاه فرضی 4",
+    "procedure": "public_two_stage",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 74000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-009-B-1",
+        "supplier": "شرکت فرضی 9-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 59200000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-009-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-009-B-2",
+        "supplier": "شرکت فرضی 9-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 68820000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-009-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-009-B-3",
+        "supplier": "شرکت فرضی 9-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 78440000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-009-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-009-B-4",
+        "supplier": "شرکت فرضی 9-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 88060000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-009-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-009-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-010",
+    "title": "خدمات نگهداری ساختمان — نمونه 10",
+    "organization": "دستگاه فرضی 5",
+    "procedure": "restricted_single",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 16000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-010-B-1",
+        "supplier": "شرکت فرضی 10-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 12800000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-010-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-010-B-2",
+        "supplier": "شرکت فرضی 10-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 14880000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-010-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-010-B-3",
+        "supplier": "شرکت فرضی 10-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 16960000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-010-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-010-B-4",
+        "supplier": "شرکت فرضی 10-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 19040000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-010-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-010-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-011",
+    "title": "بهسازی زیرساخت — نمونه 11",
+    "organization": "دستگاه فرضی 1",
+    "procedure": "restricted_two_stage",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 80000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-011-B-1",
+        "supplier": "شرکت فرضی 11-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 64000000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-011-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-011-B-2",
+        "supplier": "شرکت فرضی 11-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 74400000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-011-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-011-B-3",
+        "supplier": "شرکت فرضی 11-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 84800000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-011-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-011-B-4",
+        "supplier": "شرکت فرضی 11-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 95200000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-011-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-011-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-012",
+    "title": "فروش تجهیزات مستعمل — نمونه 12",
+    "organization": "دستگاه فرضی 2",
+    "procedure": "auction",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 59000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-012-B-1",
+        "supplier": "شرکت فرضی 12-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 47200000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-012-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-012-B-2",
+        "supplier": "شرکت فرضی 12-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 54870000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-012-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-012-B-3",
+        "supplier": "شرکت فرضی 12-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 62540000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-012-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-012-B-4",
+        "supplier": "شرکت فرضی 12-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 70210000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-012-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-012-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-013",
+    "title": "استعلام خدمات فنی — نمونه 13",
+    "organization": "دستگاه فرضی 3",
+    "procedure": "quotation",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 9000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-013-B-1",
+        "supplier": "شرکت فرضی 13-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 7200000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-013-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-013-B-2",
+        "supplier": "شرکت فرضی 13-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 8370000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-013-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-013-B-3",
+        "supplier": "شرکت فرضی 13-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 9540000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-013-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-013-B-4",
+        "supplier": "شرکت فرضی 13-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 10710000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-013-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-013-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-014",
+    "title": "خرید خدمات تخصصی — نمونه 14",
+    "organization": "دستگاه فرضی 4",
+    "procedure": "direct_award",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 8000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-014-B-1",
+        "supplier": "شرکت فرضی 14-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 6400000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-014-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-014-B-2",
+        "supplier": "شرکت فرضی 14-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 7440000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-014-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-014-B-3",
+        "supplier": "شرکت فرضی 14-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 8480000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-014-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-014-B-4",
+        "supplier": "شرکت فرضی 14-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 9520000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-014-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-014-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-015",
+    "title": "خرید تجهیزات شبکه — نمونه 15",
+    "organization": "دستگاه فرضی 5",
+    "procedure": "public_single",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 16000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-015-B-1",
+        "supplier": "شرکت فرضی 15-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 12800000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-015-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-015-B-2",
+        "supplier": "شرکت فرضی 15-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 14880000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-015-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-015-B-3",
+        "supplier": "شرکت فرضی 15-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 16960000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-015-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-015-B-4",
+        "supplier": "شرکت فرضی 15-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 19040000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-015-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-015-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-016",
+    "title": "تأمین تجهیزات آزمایشگاهی — نمونه 16",
+    "organization": "دستگاه فرضی 1",
+    "procedure": "public_two_stage",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 32000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-016-B-1",
+        "supplier": "شرکت فرضی 16-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 25600000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-016-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-016-B-2",
+        "supplier": "شرکت فرضی 16-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 29760000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-016-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-016-B-3",
+        "supplier": "شرکت فرضی 16-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 33920000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-016-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-016-B-4",
+        "supplier": "شرکت فرضی 16-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 38080000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-016-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-016-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-017",
+    "title": "خدمات نگهداری ساختمان — نمونه 17",
+    "organization": "دستگاه فرضی 2",
+    "procedure": "restricted_single",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 34000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-017-B-1",
+        "supplier": "شرکت فرضی 17-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 27200000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-017-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-017-B-2",
+        "supplier": "شرکت فرضی 17-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 31620000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-017-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-017-B-3",
+        "supplier": "شرکت فرضی 17-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 36040000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-017-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-017-B-4",
+        "supplier": "شرکت فرضی 17-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 40460000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-017-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-017-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-018",
+    "title": "بهسازی زیرساخت — نمونه 18",
+    "organization": "دستگاه فرضی 3",
+    "procedure": "restricted_two_stage",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 69000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-018-B-1",
+        "supplier": "شرکت فرضی 18-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 55200000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-018-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-018-B-2",
+        "supplier": "شرکت فرضی 18-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 64170000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-018-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-018-B-3",
+        "supplier": "شرکت فرضی 18-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 73140000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-018-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-018-B-4",
+        "supplier": "شرکت فرضی 18-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 82110000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-018-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-018-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-019",
+    "title": "فروش تجهیزات مستعمل — نمونه 19",
+    "organization": "دستگاه فرضی 4",
+    "procedure": "auction",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 82000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-019-B-1",
+        "supplier": "شرکت فرضی 19-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 65600000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-019-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-019-B-2",
+        "supplier": "شرکت فرضی 19-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 76260000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-019-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-019-B-3",
+        "supplier": "شرکت فرضی 19-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 86920000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-019-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-019-B-4",
+        "supplier": "شرکت فرضی 19-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 97580000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-019-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-019-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-020",
+    "title": "استعلام خدمات فنی — نمونه 20",
+    "organization": "دستگاه فرضی 5",
+    "procedure": "quotation",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 8000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-020-B-1",
+        "supplier": "شرکت فرضی 20-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 6400000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-020-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-020-B-2",
+        "supplier": "شرکت فرضی 20-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 7440000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-020-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-020-B-3",
+        "supplier": "شرکت فرضی 20-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 8480000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-020-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-020-B-4",
+        "supplier": "شرکت فرضی 20-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 9520000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-020-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-020-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SYN-C-021",
+    "title": "خرید خدمات تخصصی — نمونه 21",
+    "organization": "دستگاه فرضی 1",
+    "procedure": "direct_award",
+    "deadline": "2027-01-20T12:00:00+00:00",
+    "estimate_irr": 76000000000,
+    "min_technical": 70,
+    "required_docs": [
+      "registration",
+      "guarantee",
+      "technical",
+      "price"
+    ],
+    "synthetic": true,
+    "offers": [
+      {
+        "id": "SYN-C-021-B-1",
+        "supplier": "شرکت فرضی 21-1",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 60800000000,
+        "technical_score": 85,
+        "documents": [
+          {
+            "id": "SYN-C-021-B-1-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-1-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-1-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-1-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-021-B-2",
+        "supplier": "شرکت فرضی 21-2",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 70680000000,
+        "technical_score": 77,
+        "documents": [
+          {
+            "id": "SYN-C-021-B-2-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": false,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-2-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-2-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-2-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-021-B-3",
+        "supplier": "شرکت فرضی 21-3",
+        "submitted_at": "2027-01-19T10:00:00+00:00",
+        "amount_irr": 80560000000,
+        "technical_score": 69,
+        "documents": [
+          {
+            "id": "SYN-C-021-B-3-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-3-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-3-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      },
+      {
+        "id": "SYN-C-021-B-4",
+        "supplier": "شرکت فرضی 21-4",
+        "submitted_at": "2027-01-21T10:00:00+00:00",
+        "amount_irr": 90440000000,
+        "technical_score": 61,
+        "documents": [
+          {
+            "id": "SYN-C-021-B-4-registration",
+            "kind": "registration",
+            "name": "registration.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-4-guarantee",
+            "kind": "guarantee",
+            "name": "guarantee.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-4-technical",
+            "kind": "technical",
+            "name": "technical.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          },
+          {
+            "id": "SYN-C-021-B-4-price",
+            "kind": "price",
+            "name": "price.txt",
+            "verified": true,
+            "verification_basis": "synthetic_fixture",
+            "sha256": null,
+            "excerpt": "مدرک ساختگی برای آزمایش"
+          }
+        ]
+      }
+    ]
+  }
+]
