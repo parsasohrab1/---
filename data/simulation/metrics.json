@@ -1,0 +1,132 @@
+{
+  "independent_real_validation": false,
+  "model": "NAPAS-SIM-RIDGE-LOGISTIC-v1",
+  "price": {
+    "ALL": {
+      "reference_baseline": {
+        "mae_irr": 4427650219,
+        "mape_pct": 18.747
+      },
+      "ridge": {
+        "mae_irr": 3623963719,
+        "mape_pct": 14.535
+      },
+      "test_clean_offers": 1278
+    },
+    "SATE": {
+      "reference_baseline": {
+        "mae_irr": 1152277950,
+        "mape_pct": 18.754
+      },
+      "ridge": {
+        "mae_irr": 865869440,
+        "mape_pct": 14.307
+      },
+      "test_clean_offers": 439
+    },
+    "SETAD": {
+      "reference_baseline": {
+        "mae_irr": 6141462408,
+        "mape_pct": 18.743
+      },
+      "ridge": {
+        "mae_irr": 5067114361,
+        "mape_pct": 14.654
+      },
+      "test_clean_offers": 839
+    }
+  },
+  "real_world_calibration": false,
+  "signal": {
+    "ALL": {
+      "model": {
+        "accuracy": 0.9736,
+        "f1": 0.8926,
+        "fn": 38,
+        "fp": 1,
+        "precision": 0.9939,
+        "recall": 0.81,
+        "tn": 1277,
+        "tp": 162
+      },
+      "simple_baseline": {
+        "accuracy": 0.8336,
+        "f1": 0.4629,
+        "fn": 94,
+        "fp": 152,
+        "precision": 0.4109,
+        "recall": 0.53,
+        "tn": 1126,
+        "tp": 106
+      },
+      "test_offers": 1478
+    },
+    "SATE": {
+      "model": {
+        "accuracy": 0.9979,
+        "f1": 0.9859,
+        "fn": 1,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.9722,
+        "tn": 439,
+        "tp": 35
+      },
+      "simple_baseline": {
+        "accuracy": 0.8547,
+        "f1": 0.4964,
+        "fn": 2,
+        "fp": 67,
+        "precision": 0.3366,
+        "recall": 0.9444,
+        "tn": 372,
+        "tp": 34
+      },
+      "test_offers": 475
+    },
+    "SETAD": {
+      "model": {
+        "accuracy": 0.9621,
+        "f1": 0.8699,
+        "fn": 37,
+        "fp": 1,
+        "precision": 0.9922,
+        "recall": 0.7744,
+        "tn": 838,
+        "tp": 127
+      },
+      "simple_baseline": {
+        "accuracy": 0.8235,
+        "f1": 0.4486,
+        "fn": 92,
+        "fp": 85,
+        "precision": 0.4586,
+        "recall": 0.439,
+        "tn": 754,
+        "tp": 72
+      },
+      "test_offers": 1003
+    }
+  },
+  "split_counts": {
+    "test": {
+      "cases": 300,
+      "offers": 1478
+    },
+    "train": {
+      "cases": 900,
+      "offers": 4427
+    },
+    "validation": {
+      "cases": 300,
+      "offers": 1461
+    }
+  },
+  "synthetic_only": true,
+  "validation_threshold": 0.5,
+  "warnings": [
+    "All rows and scenario labels are generated; not actual market prices or actual collusion.",
+    "No use for legal exclusion, qualification, or award.",
+    "Train/validation/test use disjoint time and synthetic organization/supplier groups. Threshold selected on validation."
+  ]
+}

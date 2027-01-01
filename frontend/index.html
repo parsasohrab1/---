@@ -11,8 +11,8 @@
 <aside class="sidebar">
   <div class="brand"><div class="brand-symbol">ن</div><div><b>NAPAS</b><small>غربالگری معاملات</small></div></div>
   <p class="nav-label">فضای کاری</p>
-  <button class="nav active" data-view="overview">◈ نمای مدیریتی</button><button class="nav" data-view="cases">▤ پرونده‌ها</button><button class="nav" data-view="audit" id="auditNav">◎ تاریخچه حسابرسی</button>
-  <div class="side-bottom"><span class="pill">آزمایشی / مصنوعی</span><small>موتور غربالگری v0.2</small></div>
+  <button class="nav active" data-view="overview">◈ نمای مدیریتی</button><button class="nav" data-view="cases">▤ پرونده‌ها</button><button class="nav" data-view="simulation">◉ شبیه‌ساز ستاد و ساتع</button><button class="nav" data-view="audit" id="auditNav">◎ تاریخچه حسابرسی</button>
+  <div class="side-bottom"><span class="pill">آزمایشی / مصنوعی</span><small>موتور غربالگری v0.3</small></div>
 </aside>
 <main>
 <header class="top"><div><small>سازمان برنامه و بودجه · طرح پیشنهادی</small><h1 id="pageTitle">نمای مدیریتی</h1></div><div class="top-actions"><span id="roleName" class="pill"></span><button id="logout">خروج</button></div></header>
@@ -29,6 +29,14 @@
   <div class="panel"><div class="filters"><input id="search" placeholder="جستجو در عنوان، دستگاه یا شناسه"><select id="typeFilter"><option value="">تمام انواع معاملات</option></select></div><div id="caseTable"></div></div>
 </section>
 <section id="detail" class="view" hidden><button id="backCases">بازگشت به پرونده‌ها</button><div id="caseHeader"></div><div id="detailBody"></div></section>
+<section id="simulation" class="view" hidden>
+  <div class="section-head"><div><h2>آزمایشگاه شبیه‌سازی معاملات و فراخوان پژوهشی</h2><p>دو پروفایل مستقل · داده تولیدشده با الهام از فیلدهای عمومی · بدون رکورد واقعی</p></div></div>
+  <div id="simulationMetrics" class="metrics"></div>
+  <div id="simulationBenchmark" class="two-grid"></div>
+  <div id="simulationWorkflow" class="two-grid"></div>
+  <section class="panel"><div class="section-head"><h3>فراخوان‌های شبیه‌سازی‌شده</h3><div class="buttons"><select id="simulationSource"><option value="ALL">همه پروفایل‌ها</option><option value="SETAD">ستاد</option><option value="SATE">ساتع پژوهش</option></select><button id="simPrev">قبلی</button><button id="simNext">بعدی</button></div></div><div id="simulationTable"></div><p id="simulationPage"></p></section>
+  <section class="panel" id="simulationDetail" hidden></section>
+</section>
 <section id="audit" class="view" hidden><section class="panel"><h2>تاریخچه عملیات</h2><div id="auditTable"></div></section></section>
 </div>
 </main>

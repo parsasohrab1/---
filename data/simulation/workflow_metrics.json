@@ -1,0 +1,26 @@
+{
+  "note": "Deterministic policy mechanics on fabricated inputs; not actual screening accuracy or labor savings.",
+  "profiles": {
+    "SATE": {
+      "cases": 475,
+      "legal_decisions": 0,
+      "offers": 2371,
+      "outcomes": {
+        "criteria_met": 143,
+        "criteria_not_met": 41,
+        "exception": 2187
+      }
+    },
+    "SETAD": {
+      "cases": 1025,
+      "legal_decisions": 0,
+      "offers": 4995,
+      "outcomes": {
+        "criteria_met": 1887,
+        "criteria_not_met": 1627,
+        "exception": 1481
+      }
+    }
+  },
+  "synthetic_only": true
+}

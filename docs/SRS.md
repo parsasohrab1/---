@@ -1,4 +1,4 @@
-# Software Requirements Specification — v0.2
+# Software Requirements Specification — v0.3
 ## Implemented requirements
 | ID | Functional requirement | Implementation |
 |---|---|---|
@@ -26,3 +26,7 @@ NFR-05 P95 cached query <500ms and 99.5% availability are future pilot targets, 
 NFR-06 No protected portal scraping, CAPTCHA bypass, sealed bid leakage, or inference of official authenticity.
 NFR-07 Objective criterion outcomes only preliminary; ambiguity and mismatch remain contestable.
 NFR-08 Reproducible synthetic generation, tested endpoints and CI.
+
+
+## v0.3 additional requirements
+FR-11: authenticated paginated simulation API and profile filtering, source-specific checks and SETAD-only operator adoption. FR-12: price baseline/model and non-decisional signal explanations; no scenario labels in browse API. FR-13: bounded OCR for PNG/JPEG/scanned PDF with explicit availability/status, detached demo signature check; no identity inference. FR-14: dataset/model/versioned metrics, group-disjoint validation, reproducible tests. NFR: no production use, scope/limits visible.
