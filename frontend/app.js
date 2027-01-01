@@ -43,7 +43,7 @@ $("screenAll").onclick=async()=>{try{$("screenAll").disabled=true;const x=await 
 $("logout").onclick=async()=>{try{await post("/api/logout")}catch{}signOut()};$("openCases").onclick=()=>go("cases");$("backCases").onclick=()=>go("cases");$("newCase").onclick=newCase;$("closeModal").onclick=()=>$("modal").close();$("typeFilter").innerHTML+=opt(types);$("typeFilter").onchange=renderTable;$("search").oninput=renderTable;
 document.addEventListener("click",e=>{const x=e.target.closest("button");if(!x)return;if(x.dataset.view)go(x.dataset.view);else if(x.dataset.go)go(x.dataset.go);else if(x.classList.contains("open-case"))detail(x.dataset.id);else if(x.classList.contains("upload"))upload(x.dataset.id);else if(x.classList.contains("review"))review(x.dataset.run,x.dataset.id)});
 
-let simOffset=0,simTotal=0;
+let simOffset=0,simTotal=0,simRequest=0;
 const percent=v=>fmt(Math.round(v*1000)/10)+"٪";
 const pctRaw=v=>fmt(Math.round(v*10)/10)+"٪";
 const procs={...types,research_call:"فراخوان پژوهشی"};
@@ -56,9 +56,11 @@ async function renderSimulation(){
  await simulationList()
 }
 async function simulationList(){
- const source=$("simulationSource").value;
- const r=await json("/api/simulation/cases?source="+source+"&offset="+simOffset+"&limit=25");
+ const source=$("simulationSource").value,request=++simRequest,offset=simOffset;
+ const r=await json("/api/simulation/cases?source="+source+"&offset="+offset+"&limit=25");
+ if(request!==simRequest)return;
  simTotal=r.total;
+ $("simulationTable").dataset.source=source;
  $("simulationTable").innerHTML=table(["شناسه و عنوان","پروفایل","نوع","برآورد (ریال)","پیشنهاد"],r.items.map(c=>['<button class="sim-open" data-id="'+esc(c.id)+'">'+esc(c.title)+'</button>',esc(profileNames[c.source_profile]),esc(procs[c.procedure]),fmt(c.estimate_irr),fmt(c.offer_count)]));
  $("simulationPage").textContent=fmt(simTotal?simOffset+1:0)+" تا "+fmt(Math.min(simOffset+25,simTotal))+" از "+fmt(simTotal);
  $("simPrev").disabled=simOffset===0;$("simNext").disabled=simOffset+25>=simTotal;
