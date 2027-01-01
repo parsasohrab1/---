@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SYN-T-001",
+    "title": "مناقصه عمومی خرید تجهیزات شبکه (آزمایشی)",
+    "source": "synthetic://generator-v1",
+    "record_type": "tender",
+    "published_at": "2026-12-01",
+    "entity": "دستگاه فرضی الف",
+    "synthetic": true,
+    "bids_count": 1,
+    "estimate_irr": 1000000000,
+    "award_irr": 1310000000
+  },
+  {
+    "id": "SYN-A-002",
+    "title": "مزایده فروش تجهیزات مستعمل (آزمایشی)",
+    "source": "synthetic://generator-v1",
+    "record_type": "auction",
+    "published_at": "2026-12-02",
+    "entity": "دستگاه فرضی ب",
+    "synthetic": true,
+    "bids_count": 4,
+    "estimate_irr": 500000000,
+    "award_irr": 650000000
+  },
+  {
+    "id": "SYN-Q-003",
+    "title": "استعلام بهای خدمات نگهداری (آزمایشی)",
+    "source": "synthetic://generator-v1",
+    "record_type": "quotation",
+    "published_at": "2026-12-03",
+    "entity": "دستگاه فرضی ج",
+    "synthetic": true,
+    "bids_count": 3,
+    "estimate_irr": 220000000,
+    "award_irr": 200000000
+  }
+]
