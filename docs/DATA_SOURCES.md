@@ -1,19 +1,11 @@
-# Candidate real-world sources and acquisition plan
-
-| Source | Status | Required gate |
-|---|---|---|
-| https://fe.setadiran.ir/centralboard/#/central-board-0 | Public notice board identified; not downloaded | Access/license/policy checks; provenance and schema |
-| https://setadiran.ir | Official portal identified | Approved data-sharing interface for systematic collection |
-| https://cdb.mporg.ir | Contract portal referenced in public transparency regulations; live access unverified | Legal scope, reachability and usage rights |
-| Official organization/ساتع exports | Not available | Named owner, permitted fields, confidentiality agreement |
-
-Real data is **NOT** included in this version. Never misclassify invented synthetic records as measured data.
-
-## Manifest contract
-Each acquired row/batch must carry: dataset_id, source_system, source_url, retrieval_utc, original_record_id, sha256, authorization_or_license, pii_classification, schema_version, synthetic=false, verified_by.
-
-## Model benchmarks
-After permitted collection, establish labels from independent subject-matter reviewers; split by calendar period and procuring entity, report precision/recall/F1 and false-positive rates, drift, subgroup performance, confidence intervals and analyst decisions. Do not claim TRL-5 without a relevant-environment pilot.
-
-## Boundaries
-Public notice metadata does not authorize collecting confidential envelopes or personal/financial details. No use of private undocumented APIs or CAPTCHA bypass. Legal thresholds vary by year, must be versioned and verified before use.
+# Source inventory and acquisition
+- SETAD official portal: https://setadiran.ir ; public notice board: https://fe.setadiran.ir/centralboard/#/central-board-0 . Access and publication rights need verification.
+- Contract registry candidate: https://cdb.mporg.ir (availability and permission unverified).
+- ساتع: confirm exact service, owner, data fields and approved API/export; do not infer identity.
+- Sajat (qualification): potential approved integration, not connected or verified.
+- Open Contracting Partnership Data Registry: https://data.open-contracting.org/en/ — public procurement datasets in OCDS JSON/CSV/Excel. International benchmarking, not Iranian eligibility ground truth. Standard: https://www.open-contracting.org/data-standard/ .
+Verified international source candidate: [United Kingdom Contracts Finder](https://data.open-contracting.org/en/publication/128), published under [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/), available yearly in compressed JSONL, CSV and Excel. Source register reports known quality issues and no tenderer records; not ground truth for bid eligibility. No actual data downloaded in this checkpoint. For a legally acquired OCDS JSON or JSONL/GZIP:
+```bash
+python -m scripts.import_public path/to/public.json --source-url https://actual.publisher.example/file.json --authorization "actual license or written authorization"
+```
+Replace illustrative source/authorization with actual source evidence. Script writes minimized public notice metadata and provenance manifest under ignored data/real/local. Operator verification remains false; independently verify source URL, export authenticity, rights, and capture date before use. No bids, personal contacts or private documents are imported. Never use international data as Iranian screening labels. Authoritative labeled real cases from the beneficiary are needed for external validation.

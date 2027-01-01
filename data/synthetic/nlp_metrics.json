@@ -1,0 +1,34 @@
+{
+  "accuracy_synthetic_holdout": 1.0,
+  "caveat": "Fictional templates; uncalibrated scores; not evidence of field accuracy.",
+  "confusion": {
+    "guarantee": {
+      "guarantee": 6,
+      "price": 0,
+      "registration": 0,
+      "technical": 0
+    },
+    "price": {
+      "guarantee": 0,
+      "price": 6,
+      "registration": 0,
+      "technical": 0
+    },
+    "registration": {
+      "guarantee": 0,
+      "price": 0,
+      "registration": 6,
+      "technical": 0
+    },
+    "technical": {
+      "guarantee": 0,
+      "price": 0,
+      "registration": 0,
+      "technical": 6
+    }
+  },
+  "model": "synthetic-char-nb-v1",
+  "real_world_validation": false,
+  "test_rows": 24,
+  "training_rows": 36
+}

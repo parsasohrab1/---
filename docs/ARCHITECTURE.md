@@ -1,28 +1,12 @@
-# Architecture / Rollout Plan
-
-```text
-Public SETAD notices / authorized contract + ساتع exports / curated CSV
-              |
-    [Authorized source adapters]
-              |
-   [Raw snapshots + provenance]
-              |
-   [Validation + normalization + dedupe]
-              |
-  [Canonical PostgreSQL + secure object storage]
-              |
-  [Risk rules] [Persian NLP] [ML ranking, after real labels]
-              |
-   [Evidence-backed review and corrections]
-              |
-  [RBAC API] ---> [Persian RTL dashboards]
-              |
-    [Audit + observability + reporting]
+# Architecture v0.2
 ```
-
-Only the demo API and rules engine are implemented in v0.1.
-1. Confirm stakeholder scope, ساتع identity, legal obligations and data sharing.
-2. Ingest and reconcile historically published, authorized records.
-3. Build Persian extraction, dedup and benchmark labels with oversight experts.
-4. Implement secure workflows, monitoring, explainability and independent evaluation.
-5. Pilot in a relevant institutional setting and assemble TRL-5 evidence.
+Browser (RTL HTML/CSS/JS; same origin)
+    -> Authenticated FastAPI
+         -> validated case/offer records
+         -> text/PDF extraction, normalized identifiers, fingerprint
+         -> versioned deterministic screening engine
+         -> SQLite cases/offers/documents/results/reviews/sessions/audit
+         -> dashboard, CSV, exception-review workflow
+Offline OCDS import -> data/real/local (ignored by Git; separate from demo)
+```
+Two role keys are for a local demo only; sensitive real data is not supported. No official API is connected. Audit events are append-only through API but administrators with filesystem access could alter SQLite. Uploaded raw files are not retained. For production, introduce individual SSO/MFA, encrypted object storage, isolated parser workers, PostgreSQL, immutable/auditable external logs, data segregation, formal policy approval and signed source and evidence provenance.

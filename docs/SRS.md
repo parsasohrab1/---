@@ -1,38 +1,28 @@
-# Software Requirements Specification (SRS) — v0.1
+# Software Requirements Specification — v0.2
+## Implemented requirements
+| ID | Functional requirement | Implementation |
+|---|---|---|
+| FR-01 | Role-authenticated local workspace | app/main.py: login/logout + authorization |
+| FR-02 | Persistent synthetic case catalog, offer creation and search | SQLite + /api/cases and RTL UI |
+| FR-03 | Seven procedure labels and configurable minimum technical, base/estimate, deadline and required document types | Pydantic CaseInput |
+| FR-04 | Extract UTF-8 textual PDF/TXT; normalize Persian digits; evidence hash | upload endpoint |
+| FR-05 | Automated deterministic screening and batch run, per-rule evidence, version and snapshot hash | app/screening.py |
+| FR-06 | Preliminary match / mismatch / exception, rank by price with auction direction and ties | screen_case |
+| FR-07 | Auditor-only exception action, append audit history | review + audit endpoints |
+| FR-08 | Invalidate stale result after input changes; CSV export | latest(), report |
+| FR-09 | Summary and procedure-wise UI and mobile layout | frontend/ |
+| FR-10 | Reproducible 21 synthetic cases/84 fictional bids | scripts/generate_synthetic.py |
+| FR-11 | Separate minimized public OCDS import and manifest | app/provenance.py + script |
 
-## Architecture
-Prototype: modular Python FastAPI service with auditable deterministic risk rules and separate synthetic records. Future: PostgreSQL, object storage, background ingestion, React RTL UI, documented connectors, controlled ML and monitoring.
-
-## Functional
-FR-001 Approved CSV/JSON/API ingestion with capture timestamp, original ID, URL, hash, access authorization and schema version.
-FR-002 Normalize Persian/Arabic characters and numerals and Jalali dates while retaining raw source values.
-FR-003 Preserve raw snapshots, support cautious record deduplication and manual resolution.
-FR-004 Canonical record types: tender, auction, quotation, purchase, contract, direct award.
-FR-005 Model single/two-stage, public/restricted tender dimensions separately.
-FR-006 Calculate explainable risk indicators; keep score separate from a legal finding.
-FR-007 Implement least-privilege roles, SSO/MFA for production, access logs and approval workflows.
-FR-008 Preserve immutable audit logs, record corrections and source lineages.
-FR-009 Dashboards by agency, period, geographic unit, procedure, competition and value.
-FR-010 Persian document extraction with page/document references and sensitive-data safeguards.
-FR-011 Expose versioned APIs for search, drilldown, flag review, exports and feedback.
-FR-012 Benchmark models on independently labeled real records; use entity/time holdouts and leakage prevention.
-FR-013 Provide correction/appeal process before any consequential use.
+## Deferred requirements
+Formal policy authoring and signed approval, identity/qualification validation through authorized registries, per-user SSO/MFA, actual digital-signature and OCR validation, secure raw evidence access, two-stage envelope segregation and deadlines, scoring weights approved per procurement, corrections with formal versioned submissions, bidder-facing appeals, official registry synchronization, PostgreSQL and migration to production, tamper-evident external audit, privacy retention, storage encryption and relevant-environment deployment. No real-world training or accuracy claims; synthetic document-type classifier only.
 
 ## Nonfunctional
-NFR-001 Explicit synthetic vs real separation.
-NFR-002 No bypass of login, CAPTCHA, bidder confidentiality or site access policy.
-NFR-003 TLS, least privilege, audit, encryption and secrets management for production.
-NFR-004 Target P95 cached-query response <500 ms at defined pilot scale (not achieved).
-NFR-005 Target 99.5% pilot availability, tested backup and restore (not achieved).
-NFR-006 Persian RTL, inclusive design and Jalali/Gregorian display.
-NFR-007 Reproducible CI tests and security reviews.
-NFR-008 Traceable reasons and reproducible source evidence for every risk flag.
-
-## Implemented demo API
-GET /health; GET /records; POST /analyze; interactive API docs at /docs.
-
-## Entities
-Source, Snapshot, ProcurementNotice, Procedure, ProcuringOrganization, Supplier, Bid, AuctionLot, Contract, Amendment, Payment, Milestone, RiskFlag, Review, AuditEvent, DatasetManifest.
-
-## Acceptance stages
-G1 synthetic demonstration; G2 verified lawful records; G3 independent benchmark; G4 security/integration pilot; G5 relevant-environment validation and agency sign-off for TRL-5.
+NFR-01 Source provenance and actual/synthetic separation mandatory.
+NFR-02 Minimum local authentication with distinct keys and one-hour hashed session tokens; role enforcement on every restricted endpoint.
+NFR-03 Local-only exposure; production requires TLS, individual identity, rate limits, access monitoring, DLP, hardened isolated extraction workers, backups, penetration and restore tests.
+NFR-04 RTL and responsive UI; accessibility verification required before release.
+NFR-05 P95 cached query <500ms and 99.5% availability are future pilot targets, not achieved measurements.
+NFR-06 No protected portal scraping, CAPTCHA bypass, sealed bid leakage, or inference of official authenticity.
+NFR-07 Objective criterion outcomes only preliminary; ambiguity and mismatch remain contestable.
+NFR-08 Reproducible synthetic generation, tested endpoints and CI.

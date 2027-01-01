@@ -7,3 +7,7 @@ __pycache__/
 *.sqlite3
 data/real/*
 !data/real/README.md
+
+runtime/
+.env.*
+!.env.example

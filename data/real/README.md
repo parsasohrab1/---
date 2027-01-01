@@ -1,9 +1,2 @@
-# Real procurement data — pending
-
-No real notices, bid packets, awards or contracts have been downloaded, verified or uploaded to this repository.
-
-Candidate public source: https://fe.setadiran.ir/centralboard/#/central-board-0
-Candidate official portal: https://setadiran.ir
-Candidate contract portal (verify availability): https://cdb.mporg.ir
-
-Use only authorized public metadata or explicitly approved exports. Record original URL/ID, capture time, authorization/licensing, checksum, schema, sensitivity and redaction status. Never commit sealed bids or protected personal information to this public repository.
+# Real data — not acquired
+No real Iranian procurement records or external benchmark data downloaded. See docs/DATA_SOURCES.md for candidate sources and approved acquisition steps. The offline OCDS importer can process an authorized locally downloaded release package; imported metadata is not mixed into demo screening. Keep the local files out of this public repository.

@@ -1,29 +1,24 @@
-# Business Requirements Specification (BRS) — v0.1
-**Beneficiary (proposed, not endorsed):** Iran Plan and Budget Organization.
+# Business Requirements Specification — v0.2
 
-## Objective
-Provide evidence-based, explainable analytics across public procurement and contract lifecycles without replacing official transaction systems.
+Proposed beneficiary: Iran Plan and Budget Organization. No institutional endorsement assumed.
 
+## Purpose
+Replace routine manual screening work, not official legal authority. Run consistent, explainable checks across tenders, auctions and quotations. Operators prepare transaction data, the engine automatically applies the versioned criteria, and the oversight role handles exceptions, corrections and appeals.
+
+## Requirements and acceptance
+| ID | Requirement | Pilot acceptance target (unmeasured) |
+|---|---|---|
+| B-01 | Import authorized transaction metadata and evidence with source lineage | 100% provenance for real items |
+| B-02 | Apply type-aware, criterion-level screening | 100% execution of approved deterministic criteria on complete structured inputs |
+| B-03 | Extract structured information from Persian documents | >=98% field precision on independent annotated documents; report recall |
+| B-04 | Route missing, ambiguous and mismatched criteria to exception queue | 100% uncertain cases not falsely marked satisfied |
+| B-05 | Generate reason codes, policy version and reproducible evidence | 100% traceable results |
+| B-06 | Rank comparable proposals using disclosed approved criteria | Agreement with blind expert benchmark, with ties and stage gates |
+| B-07 | Maintain separate authority and appeal disposition | Zero automated binding legal award/exclusion |
+| B-08 | Separate identities, protect sealed bids, log access and changes | Successful access control and security assessment |
+| B-09 | Support bulk screening and dashboard | 90% reduction in routine manual time against measured baseline |
+| B-10 | Support permitted SETAD, ساتع and related registry connections | Signed data-sharing and reconciliation |
 ## Stakeholders
-Procurement teams, tender committees, contract managers, budget and finance controllers, auditors, system administrators, approved data stewards, and citizens viewing public records.
-
-## Requirements
-B-01 Consolidate and deduplicate notices with traceable official sources.
-B-02 Cover needs assessment, announcement, qualification, tender documents, submission, evaluation, award, contracting, amendments, payments, and completion.
-B-03 Classify tender procedures by one/two-stage and public/restricted dimensions; track exemptions separately.
-B-04 Analyze auctions for movable/immovable assets with permitted disclosure.
-B-05 Track estimated vs awarded amount, sole-bid patterns, repeated awards, timeline anomalies, amendments, and possible split purchases; never label risk as proven wrongdoing.
-B-06 Report contract delivery and financial/physical execution when authorized data exists.
-B-07 Support Persian search, document extraction, source-linked explanations, manual audit, and correction/appeal handling.
-B-08 Role-based Persian RTL oversight dashboards, accessible reporting, and open/public views only where legally permitted.
-B-09 Data quality, original-record preservation, permission checks, immutable audit history.
-B-10 Every consequential decision requires a responsible human.
-
-## Proposed pilot metrics (NOT measured)
-Source attribution >=95%; canonical key uniqueness >=99%; critical input validation >=95%; reviewed flag precision and recall reported by category; 100% human review of consequential alerts.
-
-## Out of scope for prototype
-Live bid submission/opening, legally binding supplier qualification, government procurement decisions, settlement or signed official exchange without authorization.
-
-## Dependencies
-Identity and governance of ساتع, authorized SETAD integration, data classification, current legal review, accountable stakeholders, and signed pilot acceptance.
+Procurement officers, technical/financial committees, regulators, finance, auditors, data stewards and authorized suppliers. System owner must approve procedures, policy, and authority limits before pilot.
+## Exclusions
+Live procurement execution, legally binding disqualification or award, verification of legal authenticity from text, unapproved personal-data collection or protected bids. Individual identity, signed policies, formal appeals and official integrations are production gates.

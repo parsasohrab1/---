@@ -3,4 +3,13 @@ services:
     build: .
     ports:
       - "127.0.0.1:8017:8000"
+    environment:
+      NPIP_OPERATOR_KEY: ${NPIP_OPERATOR_KEY:?Set a distinct operator key in .env}
+      NPIP_AUDITOR_KEY: ${NPIP_AUDITOR_KEY:?Set a distinct auditor key in .env}
+    volumes:
+      - npip_runtime:/runtime
     restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  npip_runtime:

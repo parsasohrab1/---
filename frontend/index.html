@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NAPAS | غربالگری هوشمند معاملات</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<section id="login" class="login"><div class="login-card">
+  <div class="brand-symbol">ن</div><h1>سکوی غربالگری هوشمند</h1><p>مناقصات و مزایدات · محیط آزمایشی</p>
+  <form id="loginForm"><label>کلید دسترسی سازمانی<input name="key" type="password" minlength="12" required autocomplete="current-password"></label><button class="primary">ورود به سامانه</button></form>
+  <p class="hint">از کلید اپراتور یا ناظر تنظیم‌شده در محیط محلی استفاده کنید. اطلاعات این محیط مصنوعی است.</p><div id="loginError" role="alert"></div>
+</div></section>
+<div id="workspace" hidden>
+<aside class="sidebar">
+  <div class="brand"><div class="brand-symbol">ن</div><div><b>NAPAS</b><small>غربالگری معاملات</small></div></div>
+  <p class="nav-label">فضای کاری</p>
+  <button class="nav active" data-view="overview">◈ نمای مدیریتی</button><button class="nav" data-view="cases">▤ پرونده‌ها</button><button class="nav" data-view="audit" id="auditNav">◎ تاریخچه حسابرسی</button>
+  <div class="side-bottom"><span class="pill">آزمایشی / مصنوعی</span><small>موتور غربالگری v0.2</small></div>
+</aside>
+<main>
+<header class="top"><div><small>سازمان برنامه و بودجه · طرح پیشنهادی</small><h1 id="pageTitle">نمای مدیریتی</h1></div><div class="top-actions"><span id="roleName" class="pill"></span><button id="logout">خروج</button></div></header>
+<div class="content">
+<div id="alert" role="status" hidden></div>
+<section id="overview" class="view">
+  <div class="hero"><div><div class="eyebrow">موتور ارزیابی مقدماتی</div><h2>غربالگری خودکار، قابل ردیابی و مستدل</h2><p>کنترل مدارک، مهلت، معیار فنی و مالی در یک جریان کاری واحد</p></div><div class="buttons"><button id="openCases">مشاهده پرونده‌ها</button><button id="screenAll" class="primary operator-only">غربالگری دسته‌ای</button></div></div>
+  <div class="metrics" id="metrics"></div>
+  <div class="two-grid"><section class="panel"><h3>وضعیت نتیجه غربالگری</h3><div class="bars" id="resultBars"></div></section><section class="panel"><h3>توزیع انواع معاملات</h3><div class="bars" id="procedureBars"></div></section></div>
+  <section class="panel"><div class="section-head"><h3>پرونده‌های اخیر</h3><button data-go="cases">همه پرونده‌ها</button></div><div id="recent"></div></section>
+</section>
+<section id="cases" class="view" hidden>
+  <div class="section-head"><div><h2>پرونده‌های معاملات</h2><p>جستجو، ایجاد، ثبت پیشنهاد و اجرای غربالگری</p></div><button id="newCase" class="primary operator-only">+ پرونده جدید</button></div>
+  <div class="panel"><div class="filters"><input id="search" placeholder="جستجو در عنوان، دستگاه یا شناسه"><select id="typeFilter"><option value="">تمام انواع معاملات</option></select></div><div id="caseTable"></div></div>
+</section>
+<section id="detail" class="view" hidden><button id="backCases">بازگشت به پرونده‌ها</button><div id="caseHeader"></div><div id="detailBody"></div></section>
+<section id="audit" class="view" hidden><section class="panel"><h2>تاریخچه عملیات</h2><div id="auditTable"></div></section></section>
+</div>
+</main>
+</div>
+<dialog id="modal"><div class="section-head"><h2 id="modalTitle"></h2><button id="closeModal" type="button">بستن</button></div><div id="modalBody"></div></dialog>
+<script src="/static/app.js" defer></script>
+</body></html>

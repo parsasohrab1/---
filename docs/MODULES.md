@@ -1,0 +1,15 @@
+# Product module status
+| Domain | Status |
+|---|---|
+| Tender and auction screening, quotes/direct award | preliminary deterministic checks; formal procedure/stage rules pending |
+| Document intelligence | text PDF/TXT, Persian normalization, ID candidates, hash; OCR/signature verification pending |
+| Eligibility and regulatory evaluation | demo versioned checks; verified legal rule packs pending |
+| Technical and financial evaluation | declared score/price comparison; approved scoring and authenticated evidence pending |
+| Ranking | preliminary price ordering and ties |
+| Explainability | per criterion reasons, policy version and input digest |
+| Audit and exception workflow | persistent runs and actions; legal appeals and immutable external audit pending |
+| Dashboard, auth, export | implemented local RTL, role keys, CSV |
+| Contractor history, price prediction, fraud/collusion analytics | not implemented; real authorized data and independent labels required |
+| Persian NLP / Legal RAG / ML | rule-based normalization/extraction + trained synthetic character n-gram classification suggestion; real ML/RAG validation pending |
+| Budget/contract intelligence | interfaces planned, data and approvals pending |
+| Official integration | not connected |

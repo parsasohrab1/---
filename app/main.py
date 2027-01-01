@@ -1,40 +1,202 @@
-"""Minimal synthetic-only API for the procurement intelligence scaffold."""
-import json
+"""Local full-stack prototype. Authenticated synthetic workspace; no official transaction authority."""
+import base64, binascii, csv, hashlib, hmac, io, json, os, re, secrets, time
+from contextlib import asynccontextmanager
 from pathlib import Path
-from typing import Any
-
-from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
-
+from fastapi import FastAPI, HTTPException, Depends, Header, Request
+from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
 from .core import analyze
+from .models import CaseInput, OfferInput, DocumentInput, ReviewInput, LoginInput, utc
+from .screening import screen_case, POLICY_VERSION
+from .nlp import suggest
+from .storage import ROOT, db, init, uid, now, payload, all_payload, audit, load_offers
 
-ROOT = Path(__file__).resolve().parents[1]
-app = FastAPI(title="Iran Procurement Intelligence — Prototype", version="0.1.0",
-              description="Decision support only; no official SETAD/ساتع connection.")
+@asynccontextmanager
+async def lifespan(app):
+    init()
+    yield
+app=FastAPI(title="NAPAS | غربالگری هوشمند معاملات",version="0.2.0",lifespan=lifespan)
+app.mount("/static",StaticFiles(directory=ROOT/"frontend"),name="static")
 
-class Record(BaseModel):
-    id: str
-    title: str
-    source: str
-    record_type: str
-    published_at: str
-    entity: str
-    synthetic: bool
-    bids_count: int | None = None
-    estimate_irr: float | None = None
-    award_irr: float | None = None
-
-@app.get("/health")
-def health() -> dict[str, str]:
-    return {"status": "ok"}
-
-@app.get("/records")
-def records() -> list[dict[str, Any]]:
-    return json.loads((ROOT / "data/synthetic/records.json").read_text(encoding="utf-8"))
-
-@app.post("/analyze")
-def analyze_record(record: Record) -> dict[str, Any]:
-    result = analyze(record.model_dump())
-    if not result["valid"]:
-        raise HTTPException(status_code=422, detail=result["errors"])
+def fail(status,detail): raise HTTPException(status,detail)
+def digest(value): return hashlib.sha256(value.encode()).hexdigest()
+def configured_keys():
+    return {k:os.getenv("NPIP_"+k.upper()+"_KEY","") for k in ("operator","auditor")}
+def role(authorization: str|None=Header(None)):
+    if not authorization or not authorization.startswith("Bearer "): fail(401,"Authentication required")
+    token=authorization[7:]
+    with db() as c:
+        row=c.execute("SELECT role FROM sessions WHERE hash=? AND expires>?",(digest(token),int(time.time()))).fetchone()
+    if not row: fail(401,"Session expired or invalid")
+    return row["role"]
+def operator(r=Depends(role)):
+    if r!="operator": fail(403,"Operator required")
+    return r
+def auditor(r=Depends(role)):
+    if r!="auditor": fail(403,"Auditor required")
+    return r
+def get_case(c,cid):
+    result=payload(c.execute("SELECT payload FROM cases WHERE id=?",(cid,)).fetchone())
+    if not result: fail(404,"Case not found")
     return result
+def get_offer(c,oid):
+    result=c.execute("SELECT * FROM offers WHERE id=?",(oid,)).fetchone()
+    if not result: fail(404,"Offer not found")
+    return result
+def snapshot_hash(case,offers):
+    return hashlib.sha256(json.dumps({"case":case,"offers":offers},sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+def latest(c,cid):
+    row=c.execute("SELECT id,created_at,payload FROM runs WHERE case_id=? ORDER BY rowid DESC LIMIT 1",(cid,)).fetchone()
+    if not row: return None
+    result={"id":row["id"],"created_at":row["created_at"],**payload(row)}
+    result["stale"]=result["input_sha256"]!=snapshot_hash(get_case(c,cid),load_offers(c,cid))
+    return result
+def save(c,table,record,foreign=None):
+    # Table names static at call sites.
+    if foreign is None: c.execute(f"INSERT INTO {table} VALUES (?,?)",(record["id"],json.dumps(record,ensure_ascii=False)))
+    else: c.execute(f"INSERT INTO {table} VALUES (?,?,?)",(record["id"],foreign,json.dumps(record,ensure_ascii=False)))
+@app.middleware("http")
+async def headers(request:Request,call_next):
+    response=await call_next(request)
+    response.headers["X-Content-Type-Options"]="nosniff"
+    response.headers["X-Frame-Options"]="DENY"
+    response.headers["Referrer-Policy"]="no-referrer"
+    if request.url.path.startswith("/api/"): response.headers["Cache-Control"]="no-store"
+    if request.url.path=="/" or request.url.path.startswith("/static/"):
+        response.headers["Content-Security-Policy"]="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'self'"
+    return response
+@app.get("/")
+def home(): return FileResponse(ROOT/"frontend/index.html")
+@app.get("/health")
+def health(): return {"status":"ok","mode":"synthetic","version":"0.2.0"}
+@app.get("/records")
+def records():
+    return json.loads((ROOT/"data/synthetic/records.json").read_text(encoding="utf-8"))
+@app.post("/api/login")
+def login(data:LoginInput):
+    keys=configured_keys()
+    if not all(len(v)>=12 for v in keys.values()) or keys["operator"]==keys["auditor"]:
+        fail(503,"Configure two distinct NPIP_OPERATOR_KEY and NPIP_AUDITOR_KEY values (12+ chars).")
+    found=next((r for r,key in keys.items() if hmac.compare_digest(data.key.encode(),key.encode())),None)
+    if not found: fail(401,"Invalid key")
+    token=secrets.token_urlsafe(32)
+    with db() as c:
+        c.execute("DELETE FROM sessions WHERE expires<=?",(int(time.time()),))
+        c.execute("INSERT INTO sessions VALUES (?,?,?)",(digest(token),found,int(time.time())+3600))
+        audit(c,found,"login","session")
+    return {"token":token,"role":found,"expires_in":3600}
+@app.post("/api/logout")
+def logout(authorization: str=Header(...),r=Depends(role)):
+    with db() as c:
+        c.execute("DELETE FROM sessions WHERE hash=?",(digest(authorization[7:]),))
+        audit(c,r,"logout","session")
+    return {"ok":True}
+@app.get("/api/cases")
+def cases(r=Depends(role)):
+    with db() as c:
+        rows=all_payload(c.execute("SELECT payload FROM cases ORDER BY rowid DESC"))
+        for case in rows:
+            case["offer_count"]=c.execute("SELECT count(*) FROM offers WHERE case_id=?",(case["id"],)).fetchone()[0]
+            run=latest(c,case["id"])
+            case["screened"]=bool(run and not run["stale"])
+            case["stale"]=bool(run and run["stale"])
+            case["exceptions"]=sum(x["requires_review"] for x in run["results"]) if run and not run["stale"] else None
+        return rows
+@app.get("/api/summary")
+def summary(r=Depends(role)):
+    with db() as c:
+        rows=all_payload(c.execute("SELECT payload FROM cases"))
+        results=[latest(c,x["id"]) for x in rows]
+        screened=[x for x in results if x and not x["stale"]]
+        counts={x:0 for x in ["criteria_met","criteria_not_met","exception"]}
+        for result in screened:
+            for item in result["results"]: counts[item["outcome"]]+=1
+        return {"cases":len(rows),"offers":c.execute("SELECT count(*) FROM offers").fetchone()[0],
+             "screened_cases":len(screened),"results":counts,"synthetic":True,"policy_version":POLICY_VERSION}
+@app.post("/api/cases",status_code=201)
+def make_case(data:CaseInput,r=Depends(operator)):
+    record={"id":"SYN-"+uid(),**data.model_dump(),"deadline":utc(data.deadline)}
+    with db() as c: save(c,"cases",record); audit(c,r,"create_case",record["id"])
+    return record
+@app.get("/api/cases/{cid}")
+def case_detail(cid:str,r=Depends(role)):
+    with db() as c:
+        result=get_case(c,cid)
+        return {"case":result,"offers":load_offers(c,cid),"latest_run":latest(c,cid)}
+@app.post("/api/cases/{cid}/offers",status_code=201)
+def make_offer(cid:str,data:OfferInput,r=Depends(operator)):
+    record={"id":"SYN-B-"+uid(),**data.model_dump(),"submitted_at":utc(data.submitted_at)}
+    with db() as c:
+        get_case(c,cid); save(c,"offers",record,cid); audit(c,r,"create_offer",record["id"],cid)
+    return record
+@app.post("/api/offers/{oid}/documents",status_code=201)
+def upload(oid:str,data:DocumentInput,r=Depends(operator)):
+    try: raw=base64.b64decode(data.content_b64,validate=True)
+    except (ValueError,binascii.Error): fail(422,"Invalid base64")
+    if not raw or len(raw)>2_000_000: fail(413,"Maximum document bytes: 2 MB")
+    name=Path(data.name).name
+    try:
+        if name.lower().endswith(".pdf") and raw.startswith(b"%PDF-"):
+            from pypdf import PdfReader
+            reader=PdfReader(io.BytesIO(raw))
+            if reader.is_encrypted or len(reader.pages)>30: fail(422,"Encrypted or long PDF; max 30 pages")
+            text="\n".join((page.extract_text() or "") for page in reader.pages)[:20000]
+        elif name.lower().endswith(".txt"): text=raw.decode("utf-8")[:20000]
+        else: fail(422,"Only UTF-8 TXT and textual PDF supported")
+    except HTTPException: raise
+    except Exception: fail(422,"Document extraction failed")
+    # Never infer authenticity from text. OCR/model and digital signature verification are future integrations.
+    normalized=text.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789")).replace("ي","ی").replace("ك","ک")
+    matches=re.findall(r"(?:شماره|شناسه)\s*[:：]?\s*([0-9]{3,20})",normalized)[:10]
+    record={"id":uid(),"kind":data.kind,"name":name,"verified":False,"verification_basis":"unverified_upload",
+            "sha256":hashlib.sha256(raw).hexdigest(),"excerpt":normalized[:1000],"candidate_identifiers":matches,"characters_extracted":len(normalized),"classification_suggestion":suggest(normalized)}
+    with db() as c:
+        get_offer(c,oid); save(c,"documents",record,oid); audit(c,r,"upload_document",record["id"],oid)
+    return record
+def execute_screen(c,cid,r):
+    case=get_case(c,cid); offers=load_offers(c,cid)
+    if not offers: fail(409,"No offers to screen")
+    result=screen_case(case,offers)
+    rid=uid(); stamp=now()
+    result["input_sha256"]=snapshot_hash(case,offers)
+    c.execute("INSERT INTO runs VALUES (?,?,?,?)",(rid,cid,stamp,json.dumps(result,ensure_ascii=False)))
+    audit(c,r,"screen",rid,cid+" "+POLICY_VERSION)
+    return {"id":rid,"created_at":stamp,"stale":False,**result}
+@app.post("/api/cases/screen-all")
+def screen_all(r=Depends(operator)):
+    with db() as c:
+        ids=[x[0] for x in c.execute("SELECT DISTINCT case_id FROM offers ORDER BY case_id")]
+        runs=[execute_screen(c,cid,r) for cid in ids]
+    return {"cases_screened":len(runs),"offers_screened":sum(len(x["results"]) for x in runs)}
+@app.post("/api/cases/{cid}/screen")
+def run(cid:str,r=Depends(operator)):
+    with db() as c: return execute_screen(c,cid,r)
+@app.post("/api/runs/{rid}/offers/{oid}/review")
+def review(rid:str,oid:str,data:ReviewInput,r=Depends(auditor)):
+    with db() as c:
+        row=c.execute("SELECT * FROM runs WHERE id=?",(rid,)).fetchone()
+        if not row or not any(x["offer_id"]==oid and x["requires_review"] for x in payload(row)["results"]): fail(404,"Reviewable result not found")
+        record={"id":uid(),**data.model_dump(),"at":now(),"role":r}
+        c.execute("INSERT INTO reviews VALUES (?,?,?,?)",(record["id"],rid,oid,json.dumps(record,ensure_ascii=False)))
+        audit(c,r,"review",record["id"],rid+" "+oid)
+    return record
+@app.get("/api/runs/{rid}/reviews")
+def review_history(rid:str,r=Depends(role)):
+    with db() as c:
+        return [{"offer_id":x["offer_id"],**payload(x)} for x in c.execute("SELECT offer_id,payload FROM reviews WHERE run_id=? ORDER BY rowid",(rid,))]
+@app.get("/api/audit")
+def audit_log(r=Depends(auditor)):
+    with db() as c: return [dict(x) for x in c.execute("SELECT * FROM audit ORDER BY seq DESC LIMIT 500")]
+@app.get("/api/cases/{cid}/report")
+def report(cid:str,r=Depends(role)):
+    with db() as c:
+        get_case(c,cid); run=latest(c,cid)
+        if not run or run["stale"]: fail(409,"Screen current case inputs first")
+    out=io.StringIO(); w=csv.writer(out)
+    w.writerow(["offer_id","policy_version","preliminary_outcome","provisional_rank","rule","status","evidence"])
+    def safe(value):
+        s=str(value or "")
+        return "'"+s if s.startswith(("=","+","-","@","\t","\r")) else s
+    for row in run["results"]:
+        for check in row["checks"]: w.writerow([safe(x) for x in [row["offer_id"],run["policy_version"],row["outcome"],row["provisional_rank"],check["code"],check["status"],check["evidence"]]])
+    return StreamingResponse(iter(["\ufeff"+out.getvalue()]),media_type="text/csv",headers={"Content-Disposition":"attachment; filename=screening.csv"})
