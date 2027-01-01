@@ -1,4 +1,4 @@
-# Architecture v0.2
+# Architecture v0.3
 ```
 Browser (RTL HTML/CSS/JS; same origin)
     -> Authenticated FastAPI

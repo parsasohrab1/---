@@ -1,4 +1,4 @@
-# Software Requirements Specification — v0.2
+# Software Requirements Specification — v0.3
 ## Implemented requirements
 | ID | Functional requirement | Implementation |
 |---|---|---|
